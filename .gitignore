@@ -1,0 +1,29 @@
+# Generated simulation files
+work/
+*.wlf
+*.vcd
+*.fst
+*.vpd
+*.log
+transcript
+output.txt
+
+# Questa/ModelSim generated DB files
+*.qdb
+*.qpg
+*.qtl
+*.bak
+
+# Tool/project temp files
+.DS_Store
+*.jou
+*.str
+*.pb
+*.rpt
+*.dcp
+*.bit
+*.ltx
+
+# Local/private setup
+ese507setup-csh
+.env
